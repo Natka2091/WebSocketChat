@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>WebSocker Chat</title>
+        <link href="./output.css" rel="stylesheet">
+    </head>
+    <body class="bg-slate-100 h-screen flex item-center justify-center p-4">
+
+        <div class="w-full max-w-lg bg-white rounded-2x1 shadow-lg flex flex-col h-150 overflow-hidden">
+
+            <div class="bg-indigo-600 text-white px-6 py-4 flex justify-between items-center">
+                <h1 class="text-lg font-semibold">Онлайн чат</h1>
+                <span id="status" class="text-xs bg-indigo-500 px-2.5 py-1 rounded-full">Підключення...</span>
+            </div>
+
+            <div id="chat" class="flex-1 p-4 overflow-y-auto space-y-3 bg-slate-50"></div>
+
+            <div class="p-4 bg-white border-t border-slate-200 flex gap-2">
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Ім'я"
+                    class="w-1/3 px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:border-indigo-500"
+                />
+                <input
+                    type="text"
+                    id="msgInput"
+                    placeholder="Напишіть повідомлення..."
+                    class="flex-1 px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:border-indigo-500"
+                />
+                <button
+                    id="sendBtn"
+                    class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm fond-medium transition cursor-pointer"
+                >
+                    Надіслати
+                </button>
+            </div>
+        </div>
+
+        <script src="/client.js"></script>
+    </body>
+</html>
